@@ -1,63 +1,67 @@
 <div align="center">
-  <img src="./assets/hero.svg" alt="Anish Rai — Cozy Pixel Christmas Profile Banner" width="100%" />
+  <img src="./assets/hero.svg" alt="Anish Rai — Cozy Pixel Christmas Banner" width="100%" />
 </div>
 
 <br />
+
+### 🎄 Hey, I'm Anish
+
+> ☕ *Chasing clean algorithms, fast code, and neural systems that actually generalize.*
+
+I spend my time split between **Competitive Programming** (graphs, dynamic programming, and shaving off log factors) and **AI / Machine Learning** (training models, exploring architectures, and turning math into working software).
+
+---
+
+### ✨ Focus & Toolkit
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>⚡ Competitive Programming</h4>
+      <ul>
+        <li><strong>Languages:</strong> C++, Python</li>
+        <li><strong>Core:</strong> Data Structures, Graph Theory, Dynamic Programming, Number Theory</li>
+        <li><strong>Mindset:</strong> Asymptotic efficiency &amp; clean edge-case handling</li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <h4>🧠 AI &amp; Machine Learning</h4>
+      <ul>
+        <li><strong>Stack:</strong> PyTorch, Scikit-learn, NumPy, Pandas</li>
+        <li><strong>Interests:</strong> Deep Learning, NLP &amp; LLM Systems, Transformers</li>
+        <li><strong>Tooling:</strong> Git, Linux, Docker, SQL</li>
+      </ul>
+    </td>
+  </tr>
+</table>
 
 <div align="center">
-  <a href="https://github.com/anish-rai01?tab=repositories">
-    <img src="./assets/portfolio-btn.svg" alt="Explore Work" height="42" />
-  </a>
+  <img src="https://img.shields.io/badge/C%2B%2B-0f152c?style=for-the-badge&logo=cplusplus&logoColor=fde047" alt="C++" />
+  <img src="https://img.shields.io/badge/Python-0f152c?style=for-the-badge&logo=python&logoColor=fde047" alt="Python" />
+  <img src="https://img.shields.io/badge/PyTorch-0f152c?style=for-the-badge&logo=pytorch&logoColor=f87171" alt="PyTorch" />
+  <img src="https://img.shields.io/badge/Algorithms-0f152c?style=for-the-badge&logo=thealgorithms&logoColor=38bdf8" alt="Algorithms" />
+  <img src="https://img.shields.io/badge/Linux-0f152c?style=for-the-badge&logo=linux&logoColor=4ade80" alt="Linux" />
 </div>
 
-<br />
+---
 
-<div align="center">
-  <img src="./assets/section-01.svg" alt="01 — A human behind the handle" width="100%" />
-</div>
-
-<br />
-
-**Hey, I'm Anish.** I chase the interesting problems. How do you shave a logarithmic factor off a bottleneck? What makes a model generalize beyond the training distribution? How do you turn raw math into a system that actually ships?
-
-That curiosity pulls me toward **algorithms, competitive programming, and AI/ML** — combining the rigor of asymptotic thinking with the creativity of building intelligent systems. Whether it's grinding through tough graph and DP problems under a ticking clock or training neural architectures, I care about understanding things from first principles.
-
-<br />
-
-<div align="center">
-  <img src="./assets/section-02.svg" alt="02 — Selected builds & experiments" width="100%" />
-</div>
-
-<br />
-
-A few stops on my building journey. Click a card to explore the code.
+### 🎁 Featured Repositories
 
 <p align="center">
   <a href="https://github.com/anish-rai01?tab=repositories">
-    <img src="./assets/project-01.svg" alt="Build Log 01 — AlgoVault & CP" width="49%" />
+    <img src="./assets/project-01.svg" alt="AlgoVault & CP" width="49%" />
   </a>
   <a href="https://github.com/anish-rai01?tab=repositories">
-    <img src="./assets/project-02.svg" alt="Build Log 02 — AI & ML Lab" width="49%" />
+    <img src="./assets/project-02.svg" alt="Neural & ML Lab" width="49%" />
   </a>
 </p>
 
-[Explore all repositories ↗](https://github.com/anish-rai01?tab=repositories)
-
-<br />
-
-<div align="center">
-  <img src="./assets/section-03.svg" alt="03 — My technical toolkit" width="100%" />
+<div align="right">
+  <a href="https://github.com/anish-rai01?tab=repositories"><strong>Browse all repositories →</strong></a>
 </div>
 
 <br />
 
-Tools I use, ideas I'm exploring, and the problem-solving stack that comes with me.
-
-| Area | Technologies & tools |
-| :--- | :--- |
-| **Languages** | C++ · Python · SQL · Bash |
-| **Competitive CP** | Data Structures · Graph Theory · Dynamic Programming · Number Theory |
-| **AI & ML** | PyTorch · Scikit-learn · Deep Learning · NLP & LLM Systems |
-| **Data & Math** | NumPy · Pandas · Linear Algebra · Probability & Statistics |
-| **Workflow** | Git · GitHub · VS Code · Linux · Docker |
-| **Exploring** | Transformers · Reinforcement Learning · Distributed Systems |
+<div align="center">
+  <img src="./assets/footer.svg" alt="Happy Coding & Warm Holidays" width="100%" />
+</div>
