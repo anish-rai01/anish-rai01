@@ -1,0 +1,32 @@
+<svg width="480" height="250" viewBox="0 0 480 250" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="card-bg" x1="0" y1="0" x2="480" y2="250" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0b1024"/>
+      <stop offset="100%" stop-color="#131836"/>
+    </linearGradient>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    </style>
+  </defs>
+  <rect width="480" height="250" rx="14" fill="url(#card-bg)"/>
+  
+        <g shape-rendering="crispEdges">
+          <line x1="325" y1="80" x2="375" y2="115" stroke="#f87171" stroke-opacity="0.4" stroke-width="2"/>
+          <line x1="325" y1="150" x2="375" y2="115" stroke="#f87171" stroke-opacity="0.4" stroke-width="2"/>
+          <line x1="375" y1="115" x2="425" y2="85" stroke="#fbbf24" stroke-opacity="0.4" stroke-width="2"/>
+          <line x1="375" y1="115" x2="425" y2="145" stroke="#fbbf24" stroke-opacity="0.4" stroke-width="2"/>
+          <rect x="319" y="74" width="12" height="12" fill="#f87171"/>
+          <rect x="319" y="144" width="12" height="12" fill="#f87171"/>
+          <rect x="369" y="109" width="14" height="14" fill="#fbbf24"/>
+          <rect x="419" y="79" width="12" height="12" fill="#38bdf8"/>
+          <rect x="419" y="139" width="12" height="12" fill="#38bdf8"/>
+        </g>
+  <text x="28" y="34" class="mono" font-size="10.5" fill="#fbbf24" letter-spacing="1.6">BUILD LOG / 02</text>
+  <text x="28" y="68" class="mono" font-size="26" font-weight="700" fill="#334155">02</text>
+  <text x="28" y="154" class="sans" font-size="24" font-weight="700" fill="#f8fafc" letter-spacing="-0.3">AI &amp; ML Lab</text>
+  <text x="28" y="178" class="sans" font-size="13" fill="#94a3b8">Neural models, training &amp; experiments.</text>
+  <text x="28" y="222" class="mono" font-size="10.5" fill="#64748b" letter-spacing="1.4">VIEW SOURCE</text>
+  <path d="M440 222L448 214M448 214H441.5M448 214V220.5" stroke="#fbbf24" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="0.5" y="0.5" width="479" height="249" rx="14" stroke="#242c54" stroke-width="1"/>
+</svg>
