@@ -51,7 +51,7 @@ I spend my time split between **Competitive Programming** (graphs, dynamic progr
   <a href="https://github.com/anish-rai01/AlgoVault">
     <img src="./assets/project-01.svg?v=2" alt="AlgoVault & CP" width="49%" />
   </a>
-  <a href="https://github.com/anish-rai01?tab=repositories">
+  <a href="https://github.com/anish-rai01/Neural-ML-Lab">
     <img src="./assets/project-02.svg?v=2" alt="Neural & ML Lab" width="49%" />
   </a>
 </p>
