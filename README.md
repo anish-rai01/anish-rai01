@@ -60,6 +60,25 @@ I spend my time split between **Competitive Programming** (graphs, dynamic progr
   <a href="https://github.com/anish-rai01?tab=repositories"><strong>Browse all repositories →</strong></a>
 </div>
 
+---
+
+### ☕ Connect & Profiles
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/anish-rai02/">
+    <img src="./assets/link-linkedin.svg" alt="LinkedIn — anish-rai02" width="24%" />
+  </a>
+  <a href="https://codeforces.com/profile/anish_rai03">
+    <img src="./assets/link-codeforces.svg" alt="Codeforces — anish_rai03" width="24%" />
+  </a>
+  <a href="https://www.codechef.com/users/anish_rai02">
+    <img src="./assets/link-codechef.svg" alt="CodeChef — anish_rai02" width="24%" />
+  </a>
+  <a href="https://leetcode.com/u/anish_rai03/">
+    <img src="./assets/link-leetcode.svg" alt="LeetCode — anish_rai03" width="24%" />
+  </a>
+</p>
+
 <br />
 
 <div align="center">
