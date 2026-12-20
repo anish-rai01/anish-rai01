@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/hero-v2.svg" alt="Anish Rai — Cozy Pixel Christmas Banner" width="100%" />
+  <img src="./assets/hero.svg?v=2" alt="Anish Rai — Cozy Pixel Christmas Banner" width="100%" />
 </div>
 
 <br />
